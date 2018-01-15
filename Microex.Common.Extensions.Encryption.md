@@ -4,10 +4,11 @@
 命名空间:   Microex.Common.Extensions
 
 ## 方法
-| 名称            | 说明           |     
-| ------------- |:-------------:|      
-| ComputeMd5(String)      | 获得字符串的MD5码 |  
-| ComputeMd5(byte[])     | 获得byte数组的MD5码      | 
+| 名称            | 说明           | 备注    |    
+| ------------- |:-------------:|-------------:|    
+| ComputeMd5(String)      | 获得字符串的MD5码 |         |    
+| ComputeMd5(Stream)      | 获得流的MD5码 |已被弃用     |    
+| ComputeMd5(byte[])     | 获得byte数组的MD5码      |      |     
 
 ## 示例
 下面的例子展示了如何调用Microex.Common的扩展方法，得到对应的MS5码。
