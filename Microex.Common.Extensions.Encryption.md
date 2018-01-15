@@ -28,3 +28,5 @@ stream.CopyTo(ms);
 byte[] bytes = ms.ToArray();
 string byteComputValue = bytes.ComputeMd5();
 ```
+示例代码链接：  
+https://github.com/microexs/Microex.Sample/blob/master/Microex.Sample/Microex.Sample.Console/Microex.Common/Extensions/EncryptionSample.cs
