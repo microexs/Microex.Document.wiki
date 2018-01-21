@@ -1,7 +1,8 @@
 提供MD5码的生成方法的扩展方法。      
 若要浏览此类型的源代码，请参阅[引用源](https://github.com/microexs/Microex.Common/blob/master/Microex.Common/Extensions/Encryption.cs)。    
 
-命名空间:   Microex.Common.Extensions
+命名空间:   Microex.Common.Extensions     
+nuget包：https://www.nuget.org/packages/Microex.Common/      
 
 ## 方法
 | 名称            | 说明           | 备注    |    
