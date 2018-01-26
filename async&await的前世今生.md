@@ -178,3 +178,6 @@ public struct StateMechine : IAsyncStateMachine
 
 ## 示例代码
 https://github.com/snys98/AsyncStateMechineTest      
+
+## 官方资料
+https://docs.microsoft.com/zh-cn/dotnet/api/system.runtime.compilerservices.iasyncstatemachine?view=netframework-4.7.1    
