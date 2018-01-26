@@ -174,7 +174,8 @@ public struct StateMechine : IAsyncStateMachine
 输入2，使用IAsyncStateMachine遍历树    
 可以看出，二者一毛一样     
 ![1](https://user-images.githubusercontent.com/19277908/35431419-5ebaa386-02b7-11e8-8eab-b18c5c7c4d95.png)    
-![2](https://user-images.githubusercontent.com/19277908/35431420-5f0e37b2-02b7-11e8-9f54-7b067d741c17.png)     
+![2](https://user-images.githubusercontent.com/19277908/35431420-5f0e37b2-02b7-11e8-9f54-7b067d741c17.png)
+可见，基于async和await的task不会被多线程调用         
 
 ## 示例代码
 https://github.com/snys98/AsyncStateMechineTest      
